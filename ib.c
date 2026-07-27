@@ -143,6 +143,7 @@ int main(void)
     float mark;
     float totalmarks;
     float raw;
+    float roundedraw;
 
     printf("Select your subject:\n");
 
